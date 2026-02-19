@@ -1,8 +1,27 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
-theme: just-the-docs
-
-url: https://just-the-docs.github.io
+title: Addressables Insight Pro
+description: The ultimate tool for analyzing and optimizing Unity Addressables.
+remote_theme: just-the-docs/just-the-docs
+url: https://DecNet-Games.github.io/AddressablesInsightPro-Doc
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  "DecNet Games":
+    - "//github.com/DecNet-Games"
+
+heading_anchors: true
+
+# Color scheme supports "light", "dark", "auto", "custom"
+color_scheme: dark
+
+callouts:
+  warning:
+    title: Warning
+    color: red
+  important:
+    title: Important
+    color: blue
+  tip:
+    title: Pro Tip
+    color: green
+  note:
+    title: Note
+    color: purple
